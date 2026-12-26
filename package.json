@@ -1,0 +1,10 @@
+{
+  "name": "cocapn-ai",
+  "version": "0.1.0",
+  "description": "cocapn.ai \u2014 Cocapn Fleet website: FLUX VM sandbox, Plato API pages, fleet docs.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
